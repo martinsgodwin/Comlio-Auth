@@ -25,7 +25,7 @@ export default function SignIn() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     console.log('Login submitted:', formData);
-    router.push('/dashboard'); // Redirect to dashboard after login
+    router.push('/dashboard'); 
   };
 
   const handleTogglePassword = (inputId: string) => {
